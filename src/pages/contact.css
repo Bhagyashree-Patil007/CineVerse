@@ -1,0 +1,42 @@
+/* Contact Form Input Styling */
+
+.contact-content input,
+.contact-content textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background-color: #f9fafb;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+/* Focus Effect */
+.contact-content input:focus,
+.contact-content textarea:focus {
+  border-color: #e50914;
+  background-color: #fff;
+  box-shadow: 0 0 0 3px rgba(229, 9, 20, 0.15);
+}
+
+/* Placeholder Styling */
+.contact-content input::placeholder,
+.contact-content textarea::placeholder {
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+/* Label Styling */
+.contact-content label {
+  font-weight: 600;
+  text-transform: capitalize;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Textarea resize control */
+.contact-content textarea {
+  resize: none;
+}
